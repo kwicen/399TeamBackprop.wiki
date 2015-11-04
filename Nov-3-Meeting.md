@@ -1,3 +1,5 @@
+2nd Tuesday meeting with the prof.  
+
 Things advised to try as we progress:
 * cross validation
 * replace classifiers; replace features with other features
