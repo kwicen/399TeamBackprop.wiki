@@ -5,5 +5,5 @@ Welcome to the 399TeamBackprop wiki!
 
 ***
 
-[Useful Links for Project](https://docs.google.com/document/d/1N2rNraavTtsnu2RQl_q4Au-jxyhvEb6sXGujx48lb9s/edit)
+[Useful Links for Project](https://docs.google.com/document/d/1N2rNraavTtsnu2RQl_q4Au-jxyhvEb6sXGujx48lb9s/edit)  
 [Report Rough Draft](https://docs.google.com/document/d/1G3RZ-1gcESYaFJRXNufjZXq-sJs5u0n13CkZFRnfqG8/edit)
